@@ -78,7 +78,7 @@
         },
         {
           "q": "Combien coûte Vigo ?",
-          "a": "Le socle démarre à 129 € HT par mois avec trois utilisateurs, avec engagement annuel (149 € sans engagement). Des modules s'ajoutent à la carte. Le détail est dans la grille de tarifs de cette page."
+          "a": "L'abonnement démarre à 129 € HT par mois pour le socle et trois utilisateurs. Des modules s'ajoutent à la carte selon vos besoins. Demandez une démonstration pour un chiffrage adapté à votre entreprise."
         },
         {
           "q": "Faut-il installer un logiciel ?",
@@ -147,54 +147,7 @@
             "Formation de vos équipes"
           ]
         }
-      ],
-      "grille": {
-        "titre": "Des tarifs clairs",
-        "sous": "Un socle, des modules à la carte, aucune surprise. Tarifs HT, TVA en sus.",
-        "lignes": [
-          [
-            "Socle Vigo",
-            "Clients, chantiers, planning, heures, 3 utilisateurs inclus. Engagement annuel.",
-            "129 € par mois"
-          ],
-          [
-            "Socle Vigo, sans engagement",
-            "Mêmes fonctions, résiliable à tout moment.",
-            "149 € par mois"
-          ],
-          [
-            "Utilisateur supplémentaire",
-            "Au-delà des 3 inclus.",
-            "12 € par mois"
-          ],
-          [
-            "Module Documents, Outils et communication, Assistant IA, SAV et entretien, Stock",
-            "Chaque module, au choix.",
-            "25 € par mois"
-          ],
-          [
-            "Module Pilotage",
-            "Rentabilité, marge, point mort.",
-            "35 € par mois"
-          ],
-          [
-            "Pôle RH",
-            "Pack heures, absences, contrats.",
-            "39 € par mois"
-          ],
-          [
-            "Options TVA et OD salaires",
-            "Chaque option.",
-            "12 € par mois"
-          ],
-          [
-            "Mise en route",
-            "Selon l'ampleur de la reprise de vos données.",
-            "de 490 à 1 490 €"
-          ]
-        ],
-        "note": "Le prix exact dépend des modules choisis. Demandez une démonstration pour un chiffrage sur mesure."
-      }
+      ]
     },
     {
       "id": "trajo",

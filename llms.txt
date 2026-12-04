@@ -19,7 +19,7 @@ MG Apps est un éditeur de logiciels français basé à Chatillon-sur-Seine, fon
 Questions fréquentes :
 - À qui s'adresse Vigo ? Vigo est conçu pour les menuisiers, les artisans et les petites entreprises du bâtiment qui veulent suivre leurs chantiers, leur planning, leurs heures et leur rentabilité sans multiplier les outils.
 - Vigo fait-il les devis et les factures ? Non. Vigo se relie à votre logiciel de devis et de facturation et en reprend les chiffres pour suivre la rentabilité. Vous gardez votre outil habituel, Vigo fait le lien avec le terrain.
-- Combien coûte Vigo ? Le socle démarre à 129 € HT par mois avec trois utilisateurs, avec engagement annuel (149 € sans engagement). Des modules s'ajoutent à la carte. Le détail est dans la grille de tarifs de cette page.
+- Combien coûte Vigo ? L'abonnement démarre à 129 € HT par mois pour le socle et trois utilisateurs. Des modules s'ajoutent à la carte selon vos besoins. Demandez une démonstration pour un chiffrage adapté à votre entreprise.
 - Faut-il installer un logiciel ? Non. Vigo s'utilise depuis un navigateur, sur ordinateur, tablette et téléphone. Certaines fonctions de consultation restent disponibles sans connexion.
 - Où sont hébergées mes données, et sont-elles protégées ? Chaque entreprise dispose d'une base de données isolée, hébergée en Europe, avec des droits d'accès par rôle et un historique des actions. Les données ne sont ni vendues ni mélangées avec celles d'un autre client.
 - Comment se passe la mise en service ? Nous reprenons vos clients et vos chantiers, paramétrons Vigo à votre façon et formons vos équipes. Une mise en route accompagnée est facturée une fois, selon l'ampleur de la reprise.
